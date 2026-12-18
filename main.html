@@ -1,16 +1,47 @@
 <!DOCTYPE html>
-
 <html>
-
 <head>
-	<link rel="stylesheet" href="styles.css">
+    <title>Form Login</title>
 </head>
-
 <body>
-	<!-- the entire body must be written by student -->
-    <script type="text/javascript" src="./script.js">
-</script>
+
+    <form id="myForm">
+        <label>First Name:</label>
+        <input type="text" name="First Name" id="firstName">
+        <br><br>
+
+        <label>Last Name:</label>
+        <input type="text" name="Last Name" id="lastName">
+        <br><br>
+
+        <label>Phone Number:</label>
+        <input type="text" name="Phone Number" id="phone">
+        <br><br>
+
+        <label>Email ID:</label>
+        <input type="email" name="Email ID" id="email">
+        <br><br>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <script>
+        document.getElementById("myForm").addEventListener("submit", function(event) {
+            event.preventDefault();
+
+            let firstName = document.getElementById("firstName").value;
+            let lastName = document.getElementById("lastName").value;
+            let phone = document.getElementById("phone").value;
+            let email = document.getElementById("email").value;
+
+            alert(
+                "First Name: " + firstName + " " +
+                "Last Name: " + lastName + " " +
+                "Phone Number: " + phone + " " +
+                "Email ID: " + email
+            );
+        });
+    </script>
 
 </body>
-
 </html>
